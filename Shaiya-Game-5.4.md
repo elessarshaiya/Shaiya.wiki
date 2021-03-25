@@ -13,6 +13,9 @@ Multi Client
 Skill Couldown
 004A284B - A0FF0000 to A00000FF // for black
 
+Max Stack 
+00426BD4 - nop
+
 Speed Enchant
 004E2419 - push 2
 004E241B - push 2
