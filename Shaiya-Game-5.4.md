@@ -11,7 +11,13 @@ Multi Client
 0040C486 - je to jmp
 
 Skill Couldown
-004A284B - A0FF0000 to A00000FF // for black
+004A284B - A0FF0000 to F8000000 // for black
+
+Shadow
+004A385E jnz to je
+
+Stack Colour
+004A3919 (B, G, R)
 
 Max Stack 
 00426BD4 - nop
