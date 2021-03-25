@@ -22,6 +22,12 @@ Stack Colour
 Max Stack 
 00426BD4 - nop
 
+R Bar 
+004E881B
+
+Camlimit 
+004397E3
+
 Speed Enchant
 004E2419 - push 2
 004E241B - push 2
