@@ -10,7 +10,7 @@ Multi Client
 0040C462 - jnz to jmp
 0040C486 - je to jmp
 
-Skill Couldown (Cups)
+Skill Couldown(Cups)
 004A284B - A0FF0000 to F8000000
 
 Shadow(Cups)
