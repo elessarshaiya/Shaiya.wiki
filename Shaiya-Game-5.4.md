@@ -10,13 +10,13 @@ Multi Client
 0040C462 - jnz to jmp
 0040C486 - je to jmp
 
-Skill Couldown
-004A284B - A0FF0000 to F8000000 // for black
+Skill Couldown (Cups)
+004A284B - A0FF0000 to F8000000
 
-Shadow
+Shadow(Cups)
 004A385E jnz to je
 
-Stack Colour
+Stack Colour(Cups)
 004A3919 (B, G, R)
 
 Max Stack 
@@ -28,7 +28,7 @@ R Bar
 Camlimit 
 004397E3
 
-Speed Enchant
+Speed Enchant(Bowie)
 004E2419 - push 2
 004E241B - push 2
 004E244A - push 2
@@ -36,7 +36,7 @@ Speed Enchant
 004E245D - push 3
 004E2466 - push 3
 
-Speed Reroll
+Speed Reroll(Bowie)
 004AE1A4 - nop
 004AE1A6 - nop
 004AE1A8 - nop
