@@ -61,7 +61,5 @@ Pot Delay
 004DD846 - nop
 004DD84E - nop
 
-00440E9B(alvx9)
-mov [021FD8D0],00000001 to mov [021FD8D0],00000000 
 
 ```
