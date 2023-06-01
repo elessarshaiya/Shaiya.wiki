@@ -60,6 +60,7 @@ Speed Reroll(Bowie)
 Pot Delay
 004DD846 - nop
 004DD84E - nop
-
+Offset : 00440E9B 
+mov [021FD8D0],00000001 to mov [021FD8D0],00000000 
 
 ```
